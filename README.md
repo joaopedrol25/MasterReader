@@ -1,5 +1,11 @@
 # MasterReader
 
+## Learn from scratch
+
+1. [Module 01 · Hardware, memory and code walkthrough](docs/01-foundations.md)
+2. [Windows lab · Setup, previews, Git, exercises and answers](docs/02-windows-lab.md)
+
+
 A USB-powered pocket reader for ESP32-C3 Super Mini and a 240 × 320 ST7789V SPI TFT. Prototype 01 tests readability, navigation and wiring before enclosure design. Desktop tests passed. Firmware compilation and bench validation are pending.
 
 ## 1. Preview on Windows
