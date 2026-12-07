@@ -21,7 +21,7 @@ for n, lines in enumerate(pages, 1):
     for i, line in enumerate(lines):
         pen.text((10, 6 + i*20), line, font=font, fill=1)
     pen.line((10, 289, 229, 289), fill=1)
-    pen.text((10, 294), f"JaoReader    {n}/{len(pages)}", font=font, fill=1)
+    pen.text((10, 294), f"MasterReader    {n}/{len(pages)}", font=font, fill=1)
     image.save(f"preview-{n}.png")
     data = image.tobytes()
     assert len(data) == 9600
