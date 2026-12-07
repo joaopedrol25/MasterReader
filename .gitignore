@@ -1,0 +1,6 @@
+build/
+sdkconfig*
+.vscode/
+__pycache__/
+preview-*.png
+main/pages.h
