@@ -1,4 +1,4 @@
-# JaoReader Mini
+# MasterReader
 
 A USB-powered pocket reader for ESP32-C3 Super Mini and a 240 × 320 ST7789V SPI TFT. Prototype 01 tests readability, navigation and wiring before enclosure design. Desktop tests passed. Firmware compilation and bench validation are pending.
 
@@ -7,8 +7,8 @@ A USB-powered pocket reader for ESP32-C3 Super Mini and a 240 × 320 ST7789V SPI
 Install Git and Python 3 with the Windows launcher. Open PowerShell in a parent directory and use a fresh clone. Leave any existing project folder intact.
 
 ```powershell
-git clone https://github.com/joaopedrol25/ereader.git jaoreader-mini
-cd jaoreader-mini
+git clone https://github.com/joaopedrol25/ereader.git MasterReader
+cd MasterReader
 py -m pip install Pillow
 py prepare.py
 Start-Process .\preview-1.png
