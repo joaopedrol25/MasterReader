@@ -1,0 +1,26 @@
+JaoReader Mini
+
+Olá, João!
+
+If you can read this, the first page works.
+
+Accent check
+ação coração café
+
+Press NEXT to continue.
+---
+Page two
+
+A page needs just 9,600 bytes when each pixel occupies one bit.
+
+The ESP32 expands one row at a time into LCD colors.
+
+Try THEME now.
+---
+Last page
+
+Press NEXT again. This page should stay visible.
+
+Press BACK twice to return to the beginning.
+
+Your reader is ready for a new text.
